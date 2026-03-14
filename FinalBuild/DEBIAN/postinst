@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+
+INSTALL_DIR="/var/jb/Library/CameraInject"
+mkdir -p "$INSTALL_DIR"
+chown root:wheel "$INSTALL_DIR"
+chmod 755 "$INSTALL_DIR"
+
+if [ -f "$INSTALL_DIR/config.plist" ]; then
+    chown root:wheel "$INSTALL_DIR/config.plist"
+    chmod 644 "$INSTALL_DIR/config.plist"
+fi
+
+exit 0
