@@ -22,7 +22,7 @@ APPLICATION_NAME = CameraInjectApp
 CameraInjectApp_FILES        = App/AppDelegate.m App/MainViewController.m
 CameraInjectApp_FRAMEWORKS   = UIKit Foundation CoreGraphics CoreFoundation
 CameraInjectApp_CFLAGS       = -fobjc-arc
-CameraInjectApp_INSTALL_PATH = /var/jb/Applications
+CameraInjectApp_INSTALL_PATH = /Applications
 CameraInjectApp_DISPLAY_NAME = CamInject
 
 include $(THEOS)/makefiles/application.mk
